@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[77656],{77656:function(t,e,a){a.r(e),a.d(e,{eth_estimateGas:function(){return eth_estimateGas}});var s=a(65071);async function eth_estimateGas(t,e){let a=await t({method:"eth_estimateGas",params:[e]});return(0,s.y_)(a)}}}]);
